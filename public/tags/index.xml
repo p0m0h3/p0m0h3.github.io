@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on pourya:/var/log</title>
-		<link>http://localhost:1313/tags/</link>
+		<link>https://pooria.online/tags/</link>
 		<description>Recent content in Tags on pourya:/var/log</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,82 +12,82 @@
 		
 			<lastBuildDate>Fri, 16 Oct 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://pooria.online/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Architecture</title>
-				<link>http://localhost:1313/tags/architecture/</link>
+				<link>https://pooria.online/tags/architecture/</link>
 				<pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/architecture/</guid>
+				<guid>https://pooria.online/tags/architecture/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Distributed Systems</title>
-				<link>http://localhost:1313/tags/distributed-systems/</link>
+				<link>https://pooria.online/tags/distributed-systems/</link>
 				<pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/distributed-systems/</guid>
+				<guid>https://pooria.online/tags/distributed-systems/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Kubernetes</title>
-				<link>http://localhost:1313/tags/kubernetes/</link>
+				<link>https://pooria.online/tags/kubernetes/</link>
 				<pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/kubernetes/</guid>
+				<guid>https://pooria.online/tags/kubernetes/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Consensus</title>
-				<link>http://localhost:1313/tags/consensus/</link>
+				<link>https://pooria.online/tags/consensus/</link>
 				<pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/consensus/</guid>
+				<guid>https://pooria.online/tags/consensus/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Raft</title>
-				<link>http://localhost:1313/tags/raft/</link>
+				<link>https://pooria.online/tags/raft/</link>
 				<pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/raft/</guid>
+				<guid>https://pooria.online/tags/raft/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Ids</title>
-				<link>http://localhost:1313/tags/ids/</link>
+				<link>https://pooria.online/tags/ids/</link>
 				<pubDate>Wed, 03 Sep 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/ids/</guid>
+				<guid>https://pooria.online/tags/ids/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Machine Learning</title>
-				<link>http://localhost:1313/tags/machine-learning/</link>
+				<link>https://pooria.online/tags/machine-learning/</link>
 				<pubDate>Wed, 03 Sep 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/machine-learning/</guid>
+				<guid>https://pooria.online/tags/machine-learning/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Unsupervised</title>
-				<link>http://localhost:1313/tags/unsupervised/</link>
+				<link>https://pooria.online/tags/unsupervised/</link>
 				<pubDate>Wed, 03 Sep 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/unsupervised/</guid>
+				<guid>https://pooria.online/tags/unsupervised/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Cryptography</title>
-				<link>http://localhost:1313/tags/cryptography/</link>
+				<link>https://pooria.online/tags/cryptography/</link>
 				<pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/cryptography/</guid>
+				<guid>https://pooria.online/tags/cryptography/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Fhe</title>
-				<link>http://localhost:1313/tags/fhe/</link>
+				<link>https://pooria.online/tags/fhe/</link>
 				<pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/fhe/</guid>
+				<guid>https://pooria.online/tags/fhe/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Privacy</title>
-				<link>http://localhost:1313/tags/privacy/</link>
+				<link>https://pooria.online/tags/privacy/</link>
 				<pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/privacy/</guid>
+				<guid>https://pooria.online/tags/privacy/</guid>
 				<description></description>
 			</item>
 	</channel>

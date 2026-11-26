@@ -2,63 +2,63 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/posts/engineering-the-chaos-of-llms/</loc>
+    <loc>https://pooria.online/posts/engineering-the-chaos-of-llms/</loc>
     <lastmod>2026-11-16T02:19:57+03:30</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://pooria.online/posts/</loc>
     <lastmod>2026-11-16T02:19:57+03:30</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://pooria.online/</loc>
     <lastmod>2026-11-16T02:19:57+03:30</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/architecture/</loc>
+    <loc>https://pooria.online/tags/architecture/</loc>
     <lastmod>2026-10-16T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/distributed-systems/</loc>
+    <loc>https://pooria.online/tags/distributed-systems/</loc>
     <lastmod>2026-10-16T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/kubernetes/</loc>
+    <loc>https://pooria.online/tags/kubernetes/</loc>
     <lastmod>2026-10-16T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://pooria.online/tags/</loc>
     <lastmod>2026-10-16T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/when-idempotency-masks-state-loss/</loc>
+    <loc>https://pooria.online/posts/when-idempotency-masks-state-loss/</loc>
     <lastmod>2026-10-16T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/consensus/</loc>
+    <loc>https://pooria.online/tags/consensus/</loc>
     <lastmod>2025-11-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/on-distributed-consensus/</loc>
+    <loc>https://pooria.online/posts/on-distributed-consensus/</loc>
     <lastmod>2025-11-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/raft/</loc>
+    <loc>https://pooria.online/tags/raft/</loc>
     <lastmod>2025-11-12T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/anomaly-detection-without-labels/</loc>
+    <loc>https://pooria.online/posts/anomaly-detection-without-labels/</loc>
     <lastmod>2025-09-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/ids/</loc>
+    <loc>https://pooria.online/tags/ids/</loc>
     <lastmod>2025-09-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/machine-learning/</loc>
+    <loc>https://pooria.online/tags/machine-learning/</loc>
     <lastmod>2025-09-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/unsupervised/</loc>
+    <loc>https://pooria.online/tags/unsupervised/</loc>
     <lastmod>2025-09-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/cryptography/</loc>
+    <loc>https://pooria.online/tags/cryptography/</loc>
     <lastmod>2025-06-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/fhe/</loc>
+    <loc>https://pooria.online/tags/fhe/</loc>
     <lastmod>2025-06-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/notes-on-homomorphic-encryption/</loc>
+    <loc>https://pooria.online/posts/notes-on-homomorphic-encryption/</loc>
     <lastmod>2025-06-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/privacy/</loc>
+    <loc>https://pooria.online/tags/privacy/</loc>
     <lastmod>2025-06-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/about/</loc>
+    <loc>https://pooria.online/about/</loc>
   </url>
 </urlset>

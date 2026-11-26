@@ -21,7 +21,6 @@ paginationSize = 10
 listSummaries = true
 listDateFormat = '2 Jan 2006'
 breadcrumbs = false
-footerCopyright = "All content on this web page is written by a human."
 avatar = "/images/avatar.jpg"
 
 [[params.social]]
