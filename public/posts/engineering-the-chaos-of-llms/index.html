@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-us" data-theme="auto">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering the Chaos of Large Language Models — pourya:/var/log</title><meta name="description" content="Homepage">
+<meta name="generator" content="Hugo 0.170.1">
+
+<meta property="og:title" content="Engineering the Chaos of Large Language Models">
+<meta property="og:type" content="article">
+<meta property="og:url" content="http://localhost:1313/posts/engineering-the-chaos-of-llms/"><meta property="og:description" content="Homepage"><meta property="og:image" content="http://localhost:1313/images/avatar.jpg">
+<meta name="twitter:card" content="summary">
+
+<link rel="alternate" type="application/rss+xml" title="pourya:/var/log" href="http://localhost:1313/index.xml"><link rel="stylesheet" href="http://localhost:1313/css/main.min.89ec21a6feffa9bb0f3a8d2a63148358c7bfeb24d48b53077c8211e57618b79f.css">
+<script>
+(function(){var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)})();
+</script>
+</head>
+<body><header>
+  <a href="http://localhost:1313/" class="site-title">pourya:/var/log</a>
+  <nav aria-label="Main navigation">
+    <a href="/posts">posts</a>
+    <a href="/about">about</a>
+  </nav>
+  <div class="header-actions">
+    <button class="hamburger" aria-label="Menu" aria-expanded="false" onclick="var h=this.closest('header');var o=h.classList.toggle('nav-open');this.setAttribute('aria-expanded',o);event.stopPropagation()">☰</button>
+    <button class="theme-toggle" aria-label="Toggle theme" onclick="(function(){var h=document.documentElement;var c=h.getAttribute('data-theme')||'auto';var n=c==='auto'?'dark':c==='dark'?'light':'auto';h.setAttribute('data-theme',n);localStorage.setItem('theme',n)})()">◐</button>
+  </div>
+</header>
+<main>
+<article>
+  <div class="post-header">
+    <h1>Engineering the Chaos of Large Language Models</h1>
+    <div class="post-meta">
+      <span>16 November 2026</span>
+      <span>6 min read</span>
+    </div>
+  </div>
+  <div class="post-content">
+    <p>When ChatGPT was first released, I had a random conversation in the university cafeteria with a couple of colleagues regarding whether and how LLMs are going to take away jobs from humans. Back when LLMs were a new concept to people, academics tended to be skeptical at first. As time passed and better models were released, people tended to fear this more and more. Some argued that the invention of the steam engine or the internal combustion engine made more jobs than it took away. Some claimed that LLMs are different because they might lead to Artificial General Intelligence which will be our overlord. I&rsquo;ve had this conversation with many different people ever since. I, however, still remain skeptical that LLMs are ever going to be reliable as &ldquo;thinking machines&rdquo;.</p>
+<p>Recently, I was tasked with coming up with a framework according to which our team can safely use AI as the slop code was increasing and engineers were being less confident in explaining their work/defending their decisions. This framework was supposed to cover instructions for the LLM as well as the person using it. Trying to tackle the problem, I reviewed all of the ideas and conversations I had about the role of LLMs in thinking. This post is a summary of my thoughts on the matter.</p>
+<h2 id="the-implicit-and-the-explicit">The implicit and the explicit</h2>
+<p>Before the rise of LLMs, the legendary Edsger W. Dijkstra wrote in <a href="https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html">EWD667</a>:</p>
+<blockquote>
+<p>From one gut feeling I derive much consolation: I suspect that machines to be programmed in our native tongues —be it Dutch, English, American, French, German, or Swahili— are as damned difficult to make as they would be to use.</p>
+</blockquote>
+<p>He argued that formal machines/languages AKA &ldquo;nonsensible automaton perfectly capable of carrying out nonsensical instructions&rdquo; are there for a good reason which is &ldquo;that their manipulations, in order to be legitimate, need to satisfy only a few simple rules&rdquo;.</p>
+<p>I think this means that if we were to take away the formality &ldquo;for the sake of clarity&rdquo;, we would lose some information somewhere along the way. In other words, informal natural languages can be considered a form of lossy compression. In that case, the main job of the LLM, if we consider it a thinking machine and not a search engine or autocomplete engine, would be to decompress implicit instructions into explicit ones.</p>
+<p>My understanding is that natural language is the greatest cognitive upgrade in human history and as such, it makes sense to build an information processing machine by training a model on natural languages. However, to call it a thinking machine is different. John Locke in <a href="https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding"><em>An Essay Concerning Human Understanding</em></a> argues that instead of thinking using natural language exclusively, humans use natural language as a social tool that attempts to map pure thoughts to words which can then be used to convey the thoughts to others.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> This helps us hold and convey complex abstractions and shared context and also creates <a href="https://en.wikipedia.org/wiki/Metacognition">metacognition</a>. However, this mapping is a partial function (doesn&rsquo;t have a y for every x). Therefore, words cannot be considered to carry the same information as the thoughts that generated them (Many other philosophers have stated this idea in other words). Humans have somehow created an engine to reasonably decompress words into thoughts (although still with error). Nevertheless, creating a computer program using weights and biases doesn&rsquo;t mean it necessarily possesses intelligence. I think it just shows that we can build an artificial extractor for the language-to-thought mapping of humans. It remains to be seen if intelligence has other parts or not but so far, I&rsquo;m not convinced that what LLMs are doing is &ldquo;thinking&rdquo;. Again, you may argue that the weights and biases are similar representations of words in the mind of the LLM, but this claim seems unfounded since they do not necessarily show the same properties that they do in a human brain (which by itself is an interesting topic to explore).</p>
+<p>In the end, there is nothing that you can do to make LLMs reliably solve problems because if you give them implicit instructions, some information will be lost as you keep prompting whereas if you give them explicit instructions, well, you have written the program yourself and the LLM&rsquo;s role is reduced to a buggy transpiler.</p>
+<h2 id="non-determinism-and-prompt-engineering">Non-determinism and prompt engineering</h2>
+<p>An emerging expected skill in people from all professions is the so-called prompt engineering which I define as the systematic application of experience and logic to design and improve instructions for LLMs. By systematic, I mean a method that comes with a framework that can measurably predict improvement. I think such a skill is neither real nor meaningful due to the practical non-determinism of LLMs.</p>
+<p>An LLM is a mathematical function and thus deterministic. However, if you attempt to use a deterministic LLM, you&rsquo;ll find that it will fall apart because of infinite loops, extremely predictable or shortsighted output and incoherent output for open-ended or ambiguous concepts. In practice, we need to use sampling to make LLMs viable, which makes them probabilistic.</p>
+<p>This is a problem because even if you use the exact same network with unchanged weights and biases (which by itself is not viable), I have yet to see a way to reliably predict anything regarding how it&rsquo;s going to respond. As long as this stochastic non-determinism is present, you cannot reliably apply previous experiences and your logic to the input and hope that the output improves or even stays the same.</p>
+<p>This issue is related to <a href="https://en.wikipedia.org/wiki/Control_theory">control theory</a> in which we use control engineering and applied mathematics for building guardrails around a noisy engine. I guess big AI companies like Anthropic are using such solutions to control, throttle and harness LLMs and there is active research around this as well. First, much remains to be said about controlling LLM outputs. Second, the problem definition of having LLMs reliably generate intended output demands a definition of the concept of &ldquo;intended&rdquo; itself, which is a whole separate headache if I&rsquo;m trying to do my aforementioned task of coming up with a framework to use AI with a provable net positive improvement in terms of reliability. I highly encourage reading <a href="https://arxiv.org/abs/2502.16923">this automatic prompt optimization survey</a>, which provides some insight into this problem if you are looking for an introduction.</p>
+<p>Going back to the real world, I have no measurable way to know if I&rsquo;m making any improvement to my team&rsquo;s use of LLM agents or if I&rsquo;m even degrading it when I add something to the project-wide system prompt or <code>CLAUDE.md</code> file, especially when my team uses multiple drifting models, contexts and English proficiency levels.</p>
+<h2 id="in-conclusion">In conclusion</h2>
+<p>Do I think LLMs are useless? Not at all! As a search engine, information processor, autocomplete engine and grunt-work assistant, an LLM is a miracle. But I&rsquo;m not yet convinced that because they can find scary vulnerabilities or solve open math problems by brute-force, they are thinking and can be relied upon as such.</p>
+<p>I remain curious about where this leads and ask you to email me interesting articles, blog posts or opinions.</p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>The opposite perspective is famously argued by Ludwig Wittgenstein in <a href="https://en.wikipedia.org/wiki/Philosophical_Investigations"><em>Philosophical Investigations</em></a>.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+  </div>
+</article>
+<nav class="post-nav">
+  <div class="prev">
+    <div>← <a href="http://localhost:1313/posts/when-idempotency-masks-state-loss/">When Idempotency Masks State Loss</a></div>
+  </div>
+  <div class="next">
+  </div>
+</nav>
+
+  </main><footer>
+  <a href="mailto:contact@pouryamokhtari.com" target="_blank" rel="noopener noreferrer">email</a>
+  <a href="https://www.linkedin.com/in/pooriamokhtari/" target="_blank" rel="noopener noreferrer">linkedin</a>
+  <a href="https://github.com/p0m0h3" target="_blank" rel="noopener noreferrer">github</a>
+  <span class="footer-copyright">All content on this web page is written by a human.</span>
+</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Distributed Systems on pourya:/var/log</title>
+		<link>http://localhost:1313/tags/distributed-systems/</link>
+		<description>Recent content in Distributed Systems on pourya:/var/log</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 16 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/distributed-systems/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>When Idempotency Masks State Loss</title>
+				<link>http://localhost:1313/posts/when-idempotency-masks-state-loss/</link>
+				<pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/when-idempotency-masks-state-loss/</guid>
+				<description>&lt;p&gt;Your monitoring dashboards show green metrics. Your event streaming brokers report zero consumer lag. Your application logs show zero errors. Still, your financial system experiences silent corruption.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-symptoms&#34;&gt;The Symptoms&lt;/h2&gt;&#xA;&lt;p&gt;Last week, an event-driven execution platform experienced a silent outage. The system continued processing traffic, but three symptoms appeared:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Trade history tables recorded some trades and skipped other trades.&lt;/li&gt;&#xA;&lt;li&gt;Market orders settled at unexpected execution prices.&lt;/li&gt;&#xA;&lt;li&gt;Your accounting ledger flagged balance mismatches between accounts.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Kafka showed zero lag across all consumer groups. Application containers emitted zero crash events or stack traces.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>On Distributed Consensus</title>
+				<link>http://localhost:1313/posts/on-distributed-consensus/</link>
+				<pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/on-distributed-consensus/</guid>
+				<description>&lt;p&gt;Getting a cluster of machines to agree on anything is surprisingly hard. Not hard in the way that writing a compiler is hard — hard in the way that the problem keeps shifting under your feet the moment you think you understand it.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-core-problem&#34;&gt;The Core Problem&lt;/h2&gt;&#xA;&lt;p&gt;Imagine three servers that need to agree on the value of a single integer. Each can send messages to the others, but messages can be delayed, duplicated, or dropped. Any server can crash at any time.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

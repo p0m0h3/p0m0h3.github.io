@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Kubernetes on pourya:/var/log</title>
+		<link>http://localhost:1313/tags/kubernetes/</link>
+		<description>Recent content in Kubernetes on pourya:/var/log</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 16 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/kubernetes/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>When Idempotency Masks State Loss</title>
+				<link>http://localhost:1313/posts/when-idempotency-masks-state-loss/</link>
+				<pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/when-idempotency-masks-state-loss/</guid>
+				<description>&lt;p&gt;Your monitoring dashboards show green metrics. Your event streaming brokers report zero consumer lag. Your application logs show zero errors. Still, your financial system experiences silent corruption.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-symptoms&#34;&gt;The Symptoms&lt;/h2&gt;&#xA;&lt;p&gt;Last week, an event-driven execution platform experienced a silent outage. The system continued processing traffic, but three symptoms appeared:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Trade history tables recorded some trades and skipped other trades.&lt;/li&gt;&#xA;&lt;li&gt;Market orders settled at unexpected execution prices.&lt;/li&gt;&#xA;&lt;li&gt;Your accounting ledger flagged balance mismatches between accounts.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Kafka showed zero lag across all consumer groups. Application containers emitted zero crash events or stack traces.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
