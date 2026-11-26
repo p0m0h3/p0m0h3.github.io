@@ -2,11 +2,11 @@
 title: "About"
 ---
 
-I'm Pourya Mokhtari, a computer engineer at [Sharif University of Technology](https://en.sharif.edu) where I work as a research assistant at the [Information, Network and Learning Labs](https://inl-lab.net).
+I'm Pourya Mokhtari, a computer engineer specializing in distributed systems, applied machine learning, and cryptography. I'm currently working as a DevOps engineer on fintech products, and previously worked as an MLOps engineer.
 
-My research sits at the intersection of distributed systems, applied machine learning, and cryptography. Currently I'm focused on building ML models for anomaly detection in the context of network Intrusion Detection Systems — a problem that is harder than it sounds once you account for the absence of labeled data and the relentless pace of concept drift.
+Before that, I was a research assistant at the [Information, Network and Learning Labs](https://inl-lab.net) at [Sharif University of Technology](https://en.sharif.edu), where my research focused on building ML models for anomaly detection in the context of network Intrusion Detection Systems — a problem that is harder than it sounds once you account for the absence of labeled data and the relentless pace of concept drift.
 
-Before that I spent time thinking about consensus protocols, Byzantine fault tolerance, and what it actually means to make a cluster of machines agree on anything under adversarial conditions.
+Earlier on, I also spent time thinking about consensus protocols, Byzantine fault tolerance, and what it actually means to make a cluster of machines agree on anything under adversarial conditions.
 
 ## Contact
 

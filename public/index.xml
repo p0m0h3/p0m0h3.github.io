@@ -53,7 +53,7 @@
 				<link>https://pooria.online/about/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://pooria.online/about/</guid>
-				<description>&lt;p&gt;I&amp;rsquo;m Pourya Mokhtari, a computer engineer at &lt;a href=&#34;https://en.sharif.edu&#34;&gt;Sharif University of Technology&lt;/a&gt; where I work as a research assistant at the &lt;a href=&#34;https://inl-lab.net&#34;&gt;Information, Network and Learning Labs&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;My research sits at the intersection of distributed systems, applied machine learning, and cryptography. Currently I&amp;rsquo;m focused on building ML models for anomaly detection in the context of network Intrusion Detection Systems — a problem that is harder than it sounds once you account for the absence of labeled data and the relentless pace of concept drift.&lt;/p&gt;</description>
+				<description>&lt;p&gt;I&amp;rsquo;m Pourya Mokhtari, a computer engineer specializing in distributed systems, applied machine learning, and cryptography. I&amp;rsquo;m currently working as a DevOps engineer on fintech products, and previously worked as an MLOps engineer.&lt;/p&gt;&#xA;&lt;p&gt;Before that, I was a research assistant at the &lt;a href=&#34;https://inl-lab.net&#34;&gt;Information, Network and Learning Labs&lt;/a&gt; at &lt;a href=&#34;https://en.sharif.edu&#34;&gt;Sharif University of Technology&lt;/a&gt;, where my research focused on building ML models for anomaly detection in the context of network Intrusion Detection Systems — a problem that is harder than it sounds once you account for the absence of labeled data and the relentless pace of concept drift.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

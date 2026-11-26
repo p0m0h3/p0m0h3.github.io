@@ -11,9 +11,9 @@ description = "Homepage"
 theme = 'auto'
 homeIntroTitle = "About Me"
 homeIntroContent = """
-I'm [Pourya](https://en.wikipedia.org/wiki/Pouria) Mokhtari, a computer engineer specializing in distrubted systems, applied machine learning and cryptography. I'm currently a research assistant at [Information, Network and Learning Labs](https://inl-lab.net) in Sharif University of Technology.
+I'm [Pourya](https://en.wikipedia.org/wiki/Pouria) Mokhtari, a computer engineer specializing in distributed systems, applied machine learning, and cryptography. I'm currently working as a DevOps engineer on fintech products, and previously worked as an MLOps engineer.
 
-My research focuses on developing machine-learning models for detecting anomalies in the context of Intrusion Detection Systems.
+Before that, I was a research assistant at [Information, Network and Learning Labs](https://inl-lab.net) in Sharif University of Technology, focusing on machine-learning models for anomaly detection in Intrusion Detection Systems.
 """
 homeCollectionTitle = 'Posts'
 homeCollection = 'posts'
